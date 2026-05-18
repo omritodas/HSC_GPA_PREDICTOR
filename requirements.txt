@@ -70,7 +70,7 @@ pytz==2026.2
 pywin32==311
 PyYAML==6.0.3
 requests==2.34.2
-scikit-learn
+scikit-learn==1.6.3
 scipy==1.17.1
 six==1.17.0
 skops==0.14.0
